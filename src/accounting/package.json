@@ -1,0 +1,25 @@
+{
+  "name": "accounting-system",
+  "version": "1.0.0",
+  "description": "Student Account Management System - Modernized from Legacy COBOL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "accounting",
+    "student-accounts",
+    "modernization"
+  ],
+  "author": "Development Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
